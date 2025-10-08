@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDF to Book Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="upload-container">
+    <input type="file" id="pdf-upload" accept="application/pdf">
+</div>
+
+<div class="book-container" id="book-container" style="display:none;">
+    <div id="book">
+        <canvas id="left-page"></canvas>
+        <canvas id="right-page"></canvas>
+    </div>
+    <div class="controls">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+        <span>Page: <span id="page-num"></span> / <span id="page-count"></span></span>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.8.162/pdf.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+

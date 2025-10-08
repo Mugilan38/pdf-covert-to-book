@@ -1,0 +1,66 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.upload-container {
+    margin-bottom: 20px;
+}
+
+.book-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#book {
+    display: flex;
+    justify-content: center;
+    background: #fdfdfd;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+
+canvas {
+    border: 1px solid #ccc;
+    margin: 0 5px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    border-radius: 4px;
+}
+
+/* Book dimensions — realistic proportions */
+#left-page, #right-page {
+    width: 400px;
+    height: 600px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.controls button {
+    padding: 10px 15px;
+    margin: 0 10px;
+    background: #00bfff;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.controls button:hover {
+    background: #0099cc;
+}
+
+.controls span {
+    font-size: 16px;
+}
